@@ -1,3 +1,5 @@
+package exercise2;
+
 /**
  * EquationReverser.java
  * Your Name:        İbrahim Tunahan Çakmak

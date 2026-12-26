@@ -1,3 +1,5 @@
+package exercise1;
+
 /**
  * Your Name:        İbrahim Tunahan Çakmak
  * Your Student ID:  220446033
